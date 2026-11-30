@@ -57,6 +57,7 @@ terraform state list
 terraform output
 terraform output -raw alb_dns_name
 ```
+<img width="1536" height="1024" alt="image1" src="https://github.com/user-attachments/assets/60368eb4-3f32-4de8-afa5-a73834a41c18" />
 
 ## Cleanup
 
